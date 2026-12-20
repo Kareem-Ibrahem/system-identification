@@ -1,0 +1,4 @@
+__pycache__/
+.ipynb_checkpoints/
+lab1_outputs/
+lab1_motor_data.csv
